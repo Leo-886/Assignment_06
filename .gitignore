@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+.env
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.swp
+*.swo
+venv/
+.venv/
+dist/
+build/
+*.log
